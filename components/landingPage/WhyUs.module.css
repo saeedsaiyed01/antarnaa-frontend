@@ -1,0 +1,27 @@
+@keyframes continuousRoll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animateMarquee {
+  animation: continuousRoll 90s linear infinite;
+  display: flex;
+  width: max-content; /* ensures children don't wrap */
+  white-space: nowrap;
+}
+
+/* Optional: make it faster on mobile */
+@media (max-width: 768px) {
+  .animateMarquee {
+    animation-duration: 150s; /* adjust to your liking */
+  }
+}
+
+/* Optional pause on hover (desktop only) */
+/* .animateMarquee:hover {
+  animation-play-state: paused;
+} */

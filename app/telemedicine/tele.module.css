@@ -1,0 +1,16 @@
+.mobileGradient {
+  background: linear-gradient(to bottom, #ecfdf5 0%, #ffffff 50%);
+}
+
+@media (min-width: 768px) {
+  .mobileGradient {
+    background: transparent;
+  }
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
